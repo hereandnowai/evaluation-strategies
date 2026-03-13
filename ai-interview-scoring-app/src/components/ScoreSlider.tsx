@@ -1,6 +1,5 @@
 import React from 'react';
 import { getScoreLabel, getScoreColor } from '../utils/scoreCalculator';
-import { Info } from 'lucide-react';
 
 interface ScoreSliderProps {
   value: number;

@@ -11,7 +11,7 @@ interface ScoringTableProps {
 export const ScoringTable: React.FC<ScoringTableProps> = ({ scores, onScoreChange }) => {
   return (
     <div className="space-y-2 animate-in fade-in slide-in-from-bottom-8 duration-700 delay-100 fill-mode-both">
-      {scoringCategories.map((category, index) => (
+      {scoringCategories.map((category) => (
         <CategoryCard 
           key={category.id} 
           category={category} 

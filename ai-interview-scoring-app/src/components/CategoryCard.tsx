@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { type ScoringCategory } from '../data/scoringConfig';
 import { ScoreSlider } from './ScoreSlider';
 import { calculateCategoryAverage } from '../utils/scoreCalculator';
-import { ChevronDown, ChevronUp, Info, Activity } from 'lucide-react';
+import { ChevronDown, ChevronUp, Info } from 'lucide-react';
 
 interface CategoryCardProps {
   category: ScoringCategory;
